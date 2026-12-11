@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'triboon/pubjet',
-        'pretty_version' => 'dev-dev',
-        'version' => 'dev-dev',
-        'reference' => '7f98eb6ef066024621eae9bd76fe2acec35c17dd',
+        'pretty_version' => 'dev-master',
+        'version' => 'dev-master',
+        'reference' => '24a88c673ee5cc203bcd5fe92dd516a9bd35e2b0',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -104,9 +104,9 @@
             'dev_requirement' => false,
         ),
         'triboon/pubjet' => array(
-            'pretty_version' => 'dev-dev',
-            'version' => 'dev-dev',
-            'reference' => '7f98eb6ef066024621eae9bd76fe2acec35c17dd',
+            'pretty_version' => 'dev-master',
+            'version' => 'dev-master',
+            'reference' => '24a88c673ee5cc203bcd5fe92dd516a9bd35e2b0',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

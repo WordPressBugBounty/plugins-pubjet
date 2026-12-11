@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit8a5b1bb9f5d0c3492e7e9442b2f4681d
+class ComposerStaticInit9baea57674e9dc52f5f2426a7dfb4a8c
 {
     public static $files = array (
         'a4a119a56e50fbb293281d9a48007e0e' => __DIR__ . '/..' . '/symfony/polyfill-php80/bootstrap.php',
@@ -13,67 +13,59 @@ class ComposerStaticInit8a5b1bb9f5d0c3492e7e9442b2f4681d
     );
 
     public static $prefixLengthsPsr4 = array (
-        'T' =>
-        array (
-            'Triboon\\Pubjet\\' => 15,
-        ),
-        'S' =>
+        'S' => 
         array (
             'Symfony\\Polyfill\\Php82\\' => 23,
             'Symfony\\Polyfill\\Php80\\' => 23,
             'Symfony\\Component\\OptionsResolver\\' => 34,
             'Sentry\\' => 7,
         ),
-        'P' =>
+        'P' => 
         array (
             'Psr\\Log\\' => 8,
             'Psr\\Http\\Message\\' => 17,
         ),
-        'J' =>
+        'J' => 
         array (
             'Jean85\\' => 7,
         ),
-        'G' =>
+        'G' => 
         array (
             'GuzzleHttp\\Psr7\\' => 16,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'Triboon\\Pubjet\\' =>
-        array (
-            0 => __DIR__ . '/../..' . '/src',
-        ),
-        'Symfony\\Polyfill\\Php82\\' =>
+        'Symfony\\Polyfill\\Php82\\' => 
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-php82',
         ),
-        'Symfony\\Polyfill\\Php80\\' =>
+        'Symfony\\Polyfill\\Php80\\' => 
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-php80',
         ),
-        'Symfony\\Component\\OptionsResolver\\' =>
+        'Symfony\\Component\\OptionsResolver\\' => 
         array (
             0 => __DIR__ . '/..' . '/symfony/options-resolver',
         ),
-        'Sentry\\' =>
+        'Sentry\\' => 
         array (
             0 => __DIR__ . '/..' . '/sentry/sentry/src',
         ),
-        'Psr\\Log\\' =>
+        'Psr\\Log\\' => 
         array (
             0 => __DIR__ . '/..' . '/psr/log/Psr/Log',
         ),
-        'Psr\\Http\\Message\\' =>
+        'Psr\\Http\\Message\\' => 
         array (
             0 => __DIR__ . '/..' . '/psr/http-factory/src',
             1 => __DIR__ . '/..' . '/psr/http-message/src',
         ),
-        'Jean85\\' =>
+        'Jean85\\' => 
         array (
             0 => __DIR__ . '/..' . '/jean85/pretty-package-versions/src',
         ),
-        'GuzzleHttp\\Psr7\\' =>
+        'GuzzleHttp\\Psr7\\' => 
         array (
             0 => __DIR__ . '/..' . '/guzzlehttp/psr7/src',
         ),
@@ -335,9 +327,9 @@ class ComposerStaticInit8a5b1bb9f5d0c3492e7e9442b2f4681d
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit8a5b1bb9f5d0c3492e7e9442b2f4681d::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit8a5b1bb9f5d0c3492e7e9442b2f4681d::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit8a5b1bb9f5d0c3492e7e9442b2f4681d::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit9baea57674e9dc52f5f2426a7dfb4a8c::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit9baea57674e9dc52f5f2426a7dfb4a8c::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit9baea57674e9dc52f5f2426a7dfb4a8c::$classMap;
 
         }, null, ClassLoader::class);
     }
